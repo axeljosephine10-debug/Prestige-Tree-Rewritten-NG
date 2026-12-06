@@ -41,7 +41,7 @@ addLayer("p", {
             return mult
         },
         gainExp() { // Calculate the exponent on main currency from bonuses
-            let exp = new Decimal(1)
+            let exp = new Decimal(2)
 			if (hasUpgrade("p", 31)) exp = exp.times(1.05);
 			return exp;
         },
